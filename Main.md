@@ -4,3 +4,5 @@
 https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows, 염희균 교수님 깃헙 주소(https://github.com/heegyun/HRD_java)
 * 프로그래머스, CodeUp 사이트 참고
 * ECLIPSE FOUNDATION (https://www.eclipse.org/)<자바 환경>
+
+*2. 첫번째 예제 

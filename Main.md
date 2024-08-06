@@ -1,7 +1,7 @@
 # 객체지향프로그래밍 기초
 ## 자바01
 * 1. 자바 환경설정
-https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows, 염희균 교수님 깃헙 주소(https://github.com/heegyun/HRD_java)
+https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows, 염희균 교수님 깃헙 주소(https://github.com/heegyun/HRD_java), (https://github.com/heegyun/24_HRD_JAVA)
 * 프로그래머스, CodeUp 사이트 참고
 * ECLIPSE FOUNDATION (https://www.eclipse.org/)<자바 환경>
 * https://github.com/naver/d2codingfont <개발자용 d2코딩폰트>

@@ -5,4 +5,4 @@ https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows, 염희균 
 * 프로그래머스, CodeUp 사이트 참고
 * ECLIPSE FOUNDATION (https://www.eclipse.org/)<자바 환경>
 
-*2. 첫번째 예제 
+*2. 첫번째 예제[첫번째 예제](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/Hello.java)

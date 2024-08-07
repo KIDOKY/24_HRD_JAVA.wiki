@@ -27,3 +27,25 @@
 > String
 * println() method로 변수 값 출력<System.out.println() 이용>
 * Scanner 타입 변수 활용< Scanner scanner = new Scanner(System.in);>
+
+***
+**3장 중요한 부분**
+* 부호/증감 연산자
+* 산술 연산자
+* 오버플로우와 언더플로우
+* 비교 연산자
+* 논리 연산자
+* 비트 논리/이동 연산자
+* 대입 연산자
+* 삼항 연산자
+* 연산이 수행되는 순서
+
+***
+**4장 중요한 부분**
+* if 문
+* switch 문
+* for 문
+* while 문
+* do-while 문
+* break 문
+* continue 문

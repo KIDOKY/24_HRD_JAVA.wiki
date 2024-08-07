@@ -26,12 +26,12 @@
 > boolean
 > String
 * println() method로 변수 값 출력<System.out.println() 이용>
+> [VarTest1](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day01/VarTest1.java)
+> [VarTest2](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day01/VarTest2.java)
+> [VarTest3](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day01/VarTest3.java)
+> [VarTest4](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day01/VarTest4.java)
+> [VarTest5](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day01/VarTest5.java)
 * Scanner 타입 변수 활용< Scanner scanner = new Scanner(System.in);>
-[VarTest1](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day01/VarTest1.java)
-[VarTest2](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day01/VarTest2.java)
-[VarTest3](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day01/VarTest3.java)
-[VarTest4](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day01/VarTest4.java)
-[VarTest5](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day01/VarTest5.java)
 
 ***
 **3장**

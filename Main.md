@@ -42,7 +42,7 @@
 
 ***
 **4장 중요한 부분**
-* if 문
+* if 문, if-else문
 * switch 문
 * for 문
 * while 문

@@ -48,9 +48,19 @@
 ***
 **4장**
 * if 문, if-else문
+> [IfExam](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/IfExam.java)
+> [IfExam2](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/IfExam2.java)
+> [IfExam3](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/IfExam3.java)
 * switch 문
 * for 문
+> [ForExam1](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/ForExam1.java)
+> [ForExam2](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/ForExam2.java)
 * while 문
+> [WhileExam1](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/WhileExam1.java)
+> [WhileExam2](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/WhileExam2.java)
+> [WhileExam3](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/WhileExam3.java)
 * do-while 문
+[DoWhileExam1](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/DoWhileExam1.java)
+[DoWhileExam2](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/DoWhileExam2.java)
 * break 문
 * continue 문

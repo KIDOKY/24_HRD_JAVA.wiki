@@ -64,3 +64,12 @@
 > [DoWhileExam2](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/DoWhileExam2.java)
 * break 문
 * continue 문
+
+***
+**5장**
+*참조 타입
+*==, != 연산자
+*null 값, NullPointerException
+*String 타입
+*배열(Array) 타입
+*다차원 배열

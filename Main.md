@@ -15,68 +15,61 @@
 
 ***
 **2장**
-* 변수(variable)
-> byte
-> short
-> char
-> int
-> long
-> float
-> double
-> boolean
-> String
+* 변수(variable) 타입
+> 기본 타입: byte, short, char, int, long
+> 실수 타입: float, double
+> 논리 타입: boolean
+> 문자열 타입: String
 * println() method로 변수 값 출력<System.out.println() 이용>
 > [VarTest1](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day01/VarTest1.java)
 > [VarTest2](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day01/VarTest2.java)
 > [VarTest3](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day01/VarTest3.java)
 > [VarTest4](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day01/VarTest4.java)
 > [VarTest5](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day01/VarTest5.java)
-* Scanner 타입 변수 활용< Scanner scanner = new Scanner(System.in);>
+* Scanner 클래스를 사용하여 사용자 입력 받기 < Scanner scanner = new Scanner(System.in);>
 
 ***
 **3장**
-* 부호/증감 연산자
-* 산술 연산자
-* overflow와 underflow
-* 비교 연산자
-* 논리 연산자
-* 비트 논리/이동 연산자
-* 대입 연산자
-* 삼항 연산자
-* 연산이 수행되는 순서
+* 부호/증감 연산자 (+, -, ++, --)
+* 산술 연산자 (+, -, *, /, %)
+* overflow와 underflow : 데이터 타입의 범위를 초과하는 계산
+* 비교 연산자 (==, !=, >, <, >=, <=)
+* 논리 연산자 (&&, ||, !)
+* 비트 논리/이동 연산자(&, |, ^, ~, <<, >>, >>>)
+* 대입 연산자(=, +=, -=, *=, /=, %=)
+* 삼항 연산자(? :)
+* 연산이 수행되는 순서: 연산자의 우선순위와 결합 규칙
 
 ***
 **4장**
-* if 문, if-else문
+* 조건문<if 문, if-else문>
 > [IfExam](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/IfExam.java)
 > [IfExam2](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/IfExam2.java)
 > [IfExam3](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/IfExam3.java)
-* switch 문
-* for 문
+* switch 문: switch문을 사용하여 변수 값에 따라 다양한 코드 블록 실행
+* 반복문<for 문>: 정해진 횟수만큼 반복
 > [ForExam1](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/ForExam1.java)
 > [ForExam2](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/ForExam2.java)
 > [RandomExam](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/RandomExam.java)
-* while 문
+* 반복문<while 문>: 조건이 참일 때 반복
 > [WhileExam1](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/WhileExam1.java)
 > [WhileExam2](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/WhileExam2.java)
 > [WhileExam3](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/WhileExam3.java)
-* do-while 문
+* 반복문<do-while 문>: 조건 검사 후 실행, 최소 한 번 실행
 > [DoWhileExam1](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/DoWhileExam1.java)
 > [DoWhileExam2](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/DoWhileExam2.java)
-* break 문
+* 제어문<break 문>: 반복문 또는 switch문에서 탈출
 > [game](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/Game.java)
-* continue 문
+* 제어문<continue 문>: 현재 반복을 건너뛰고 다음 반복으로 이동
 > [Game3](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/Game3.java)
 
 ***
 **5장**
-* 참조 타입
-* ==, != 연산자
-* null 값, NullPointerException
+* 참조 타입: <==, != 연산자>, <null 값, NullPointerException>
 * String 타입
 * 배열(Array) 타입
 * 다차원 배열
-* 열거(Enum) 타입
+* 열거(Enum) 타입: enum 타입을 사용하여 고정된 상수 집합 정의
 
 ***
 **6장**

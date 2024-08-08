@@ -60,7 +60,7 @@
 > [WhileExam2](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/WhileExam2.java)
 > [WhileExam3](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/WhileExam3.java)
 * do-while 문
-[DoWhileExam1](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/DoWhileExam1.java)
-[DoWhileExam2](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/DoWhileExam2.java)
+> [DoWhileExam1](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/DoWhileExam1.java)
+> [DoWhileExam2](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/DoWhileExam2.java)
 * break 문
 * continue 문

@@ -55,6 +55,7 @@
 * for 문
 > [ForExam1](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/ForExam1.java)
 > [ForExam2](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/ForExam2.java)
+> [RandomExam](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/RandomExam.java)
 * while 문
 > [WhileExam1](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/WhileExam1.java)
 > [WhileExam2](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/WhileExam2.java)
@@ -63,7 +64,9 @@
 > [DoWhileExam1](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/DoWhileExam1.java)
 > [DoWhileExam2](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/DoWhileExam2.java)
 * break 문
+> [game](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/Game.java)
 * continue 문
+> [Game3](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/Game3.java)
 
 ***
 **5장**
@@ -73,6 +76,7 @@
 * String 타입
 * 배열(Array) 타입
 * 다차원 배열
+* 열거(Enum) 타입
 
 ***
 **6장**

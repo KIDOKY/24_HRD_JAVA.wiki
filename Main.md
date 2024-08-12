@@ -11,6 +11,7 @@
 * **Programmers, CodeUp, Notion** 사이트 참고
 * (https://github.com/naver/d2codingfont) <개발자용 d2코딩폰트>
 * [첫번째 예제](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/Hello.java)
+* java api 사이트 참고<ctrl + f를 사용해서 단어 찾으면 됨>
 
 
 ***
@@ -125,3 +126,13 @@
 * 객체 타입 확인<instanceof 연산자>
 > [GameCharacterTest](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day04/GameCharacterTest.java)
 * 추상 클래스
+
+***
+## 자바08
+**8장**
+* 
+
+***
+## 자바09
+**9장**
+* 

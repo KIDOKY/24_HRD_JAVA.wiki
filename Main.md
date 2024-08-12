@@ -131,28 +131,28 @@
 ## 자바08 인터페이스
 **8장**
 * 인터페이스와 구현 클래스 선언
-[ActionExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/ActionExample.java)
-[AnimalTest](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/AnimalTest.java)
+> [ActionExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/ActionExample.java)
+> [AnimalTest](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/AnimalTest.java)
 * private 메소드
 [ButtonExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/ButtonExample.java)
 * 다중 인터페이스<implements>
-[DaoExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/DaoExample.java)
-[DriverTest](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/DriverTest.java)
-[Main](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/Main.java)
-[PrintText](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/PrintText.java)
-[Printable](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/Printable.java)
-[TV](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/TV.java)
-[SoundableExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/SoundableExample.java)
+> [DaoExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/DaoExample.java)
+> [DriverTest](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/DriverTest.java)
+> [Main](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/Main.java)
+> [PrintText](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/PrintText.java)
+> [Printable](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/Printable.java)
+> [TV](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/TV.java)
+> [SoundableExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/SoundableExample.java)
 * 인터페이스 상속
 * 다형성
 * 객체 타입 확인<instanceof 연산자>
-[SchoolApp](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/SchoolApp.java)
-[Person](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/Person.java)
-[Staff](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/Staff.java)
-[Student](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/Student.java)
-[Teacher](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/Teacher.java)
+> [SchoolApp](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/SchoolApp.java)
+> [Person](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/Person.java)
+> [Staff](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/Staff.java)
+> [Student](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/Student.java)
+> [Teacher](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/Teacher.java)
 * 외전
-[SwingTest](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/SwingTest.java)
+> [SwingTest](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/SwingTest.java)
 
 ***
 ## 자바09 중첩 선언과 익명 객체

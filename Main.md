@@ -91,7 +91,13 @@
 * 클래스 선언
 * 객체 생성과 클래스 변수
 * 필드 선언과 사용
+[Car](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day03/Car.java)
+[CarExam](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day03/CarExam.java)
+[JobApp](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day03/JobApp.java)
+[Person](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day03/Person.java)
 * 생성자/메소드 선언과 호출
+[Calculator](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day03/Calculator.java)
+[CalculatorTest](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day03/CalculatorTest.java)
 * 인스턴스 멤버
 * 정적 멤버
 * final 필드와 상수

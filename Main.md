@@ -80,8 +80,8 @@
 > [ArrayCreateByValueListExample3](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day03/ArrayCreateByValueListExample3.java)
 > [ArrayCreateByValueListExample4](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day03/ArrayCreateByValueListExample4.java)
 * 열거(Enum) 타입: enum 타입을 사용하여 고정된 상수 집합 정의
-[Week](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day03/Week.java)
-[WeekExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day03/WeekExample.java)
+> [Week](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day03/Week.java)
+> [WeekExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day03/WeekExample.java)
 
 ***
 ## 자바06

@@ -134,7 +134,7 @@
 > [ActionExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/ActionExample.java)
 > [AnimalTest](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/AnimalTest.java)
 * private 메소드
-[ButtonExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/ButtonExample.java)
+> [ButtonExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/ButtonExample.java)
 * 다중 인터페이스<implements>
 > [DaoExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/DaoExample.java)
 > [DriverTest](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/DriverTest.java)

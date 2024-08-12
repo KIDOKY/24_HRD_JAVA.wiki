@@ -86,10 +86,7 @@
 ***
 ## 자바06
 **6장**
-* 객체 지향 프로그래밍
-* 객체와 클래스
-* 클래스 선언
-* 객체 생성과 클래스 변수
+* 객체 생성과 클래스 변수/선언
 * 필드 선언과 사용
 [Car](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day03/Car.java)
 [CarExam](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day03/CarExam.java)

@@ -95,14 +95,33 @@
 * 생성자/메소드 선언과 호출
 > [Calculator](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day03/Calculator.java)
 > [CalculatorTest](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day03/CalculatorTest.java)
-* 인스턴스 멤버
-* 정적 멤버
-* final 필드와 상수
+* 인스턴스 멤버와 정적 멤버, final 필드와 상수
+> [Account](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/bankprogram/Account.java)
+> [BankApplication](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/bankprogram/BankApplication.java)
+> [Airplane](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day04/Airplane.java)
+> [SupersonicAirplane](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day04/SupersonicAirplane.java)
+> [SupersonicAirplaneExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day04/SupersonicAirplaneExample.java)
+> [JobApp2](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day04/JobApp2.java)
+> [Company2](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day04/Company2.java)
 * 패키지
 * 접근 제한자
 * Getter와 Setter
+> [Tire](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day04/Tire.java)
+> [HankookTire](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day04/HankookTire.java)
+> [KumhoTire](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day04/KumhoTire.java)
+> [CarExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day04/CarExample.java)
 * 싱글톤 패턴
 
 ***
 ## 자바07
 **7장**
+* 클래스 상속과 부모 생성자 호출
+> [Phone](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day04/Phone.java)
+> [SmartPhone](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day04/SmartPhone.java)
+> [SmartPhoneExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day04/SmartPhoneExample.java)
+> [GameCharacterTest](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day04/GameCharacterTest.java)
+* 메소드 재정의
+* final 클래스와 final 메소드
+* 객체 타입 확인<instanceof 연산자>
+> [GameCharacterTest](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day04/GameCharacterTest.java)
+* 추상 클래스

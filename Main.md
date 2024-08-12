@@ -14,6 +14,7 @@
 
 
 ***
+## 자바02
 **2장**
 * 변수(variable) 타입
 > 기본 타입: byte, short, char, int, long
@@ -29,6 +30,7 @@
 * Scanner 클래스를 사용하여 사용자 입력 받기 < Scanner scanner = new Scanner(System.in);>
 
 ***
+## 자바03
 **3장**
 * 부호/증감 연산자 (+, -, ++, --)
 * 산술 연산자 (+, -, *, /, %)
@@ -41,6 +43,7 @@
 * 연산이 수행되는 순서: 연산자의 우선순위와 결합 규칙
 
 ***
+## 자바04
 **4장**
 * 조건문<if 문, if-else문>
 > [IfExam](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/IfExam.java)
@@ -64,14 +67,24 @@
 > [Game3](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day02/Game3.java)
 
 ***
+## 자바05
 **5장**
 * 참조 타입: <==, != 연산자>, <null 값, NullPointerException>
 * String 타입
-* 배열(Array) 타입
-* 다차원 배열
+> [Member](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day03/Member.java)
+> [MemberService](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day03/MemberService.java)
+> [MemberTest](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day03/MemberTest.java)
+* 배열(Array) 타입, 다차원 배열
+> [ArrayCreateByValueListExample1](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day03/ArrayCreateByValueListExample.java)
+> [ArrayCreateByValueListExample2](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day03/ArrayCreateByValueListExample2.java)
+> [ArrayCreateByValueListExample3](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day03/ArrayCreateByValueListExample3.java)
+> [ArrayCreateByValueListExample4](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day03/ArrayCreateByValueListExample4.java)
 * 열거(Enum) 타입: enum 타입을 사용하여 고정된 상수 집합 정의
+[Week](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day03/Week.java)
+[WeekExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day03/WeekExample.java)
 
 ***
+## 자바06
 **6장**
 * 객체 지향 프로그래밍
 * 객체와 클래스
@@ -86,3 +99,7 @@
 * 접근 제한자
 * Getter와 Setter
 * 싱글톤 패턴
+
+***
+## 자바07
+**7장**

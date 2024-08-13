@@ -18,16 +18,16 @@
 ## 자바02 변수와 타입
 **2장**
 * 변수(variable) 타입
-> 기본 타입: byte, short, char, int, long
-> 실수 타입: float, double
-> 논리 타입: boolean
-> 문자열 타입: String
+1. > 기본 타입: byte, short, char, int, long
+2. > 실수 타입: float, double
+3. > 논리 타입: boolean
+4. > 문자열 타입: String
 * println() method로 변수 값 출력<System.out.println() 이용>
-> [VarTest1](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day01/VarTest1.java)
-> [VarTest2](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day01/VarTest2.java)
-> [VarTest3](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day01/VarTest3.java)
-> [VarTest4](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day01/VarTest4.java)
-> [VarTest5](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day01/VarTest5.java)
+1. > [VarTest1](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day01/VarTest1.java)
+2. > [VarTest2](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day01/VarTest2.java)
+3. > [VarTest3](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day01/VarTest3.java)
+4. > [VarTest4](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day01/VarTest4.java)
+5. > [VarTest5](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day01/VarTest5.java)
 * Scanner 클래스를 사용하여 사용자 입력 받기 < Scanner scanner = new Scanner(System.in);>
 
 ***

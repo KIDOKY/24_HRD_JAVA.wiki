@@ -200,24 +200,45 @@
 * **예외 처리 코드**: 예외가 발생할 수 있는 코드 블록을 'try'블록으로 감싸고, 발생할 수 있는 예외를 'catch'블록에서 처리함. 필요에 따라 'finally'블록을 추가하여 예외 발생 여부와 관계없이 실행할 코드를 작성할 수 있음.
 1. > [DataInOutStream](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day06/DataInOutStream.java)
 2. > [FileWriterExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day06/FileWriterExample.java)
-* **예외 종류에 따른 처리**: 
-* **리소스 자동 닫기**
-* **예외 떠넘기기**
+* **예외 종류에 따른 처리**: 체크트 예외는 컴파일 타임에 처리해야 하는 예외로 'IOException', 'SQLException'등이 있음. 메소드 선언에서 'throws'를 사용하여 체크드 예외를 명시해야 함. 런타임 예외는 컴파일 타임에 처리할 필요가 없는 예외로 'NullPointerException', 'ArrayIndexOutOfBoundsException'등이 있음. 'try-catch'로 처리하지 않아도 컴파일 오류가 발생하지 않음.
+* **리소스 자동 닫기**: 'try-with-resources'문을 사용하여 자동으로 리소스를 닫을 수 있음. 'AutoCloseable' 또는 'Closeable' 인터페이스를 구현한 객체를 사용하면, 'try' 블록이 종료될 때 자동으로 리소스가 닫힘.
+* **예외 떠넘기기**: 메소드가 처리하지 않은 예외를 호출한 메소드로 전달할 수 있음. 이를 통해 메소드 서명에서 'throws'키워드를 사용하여 예외를 선언함.
 1. > [AccountExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day06/AccountExample.java)
 2. > [ReadExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day06/ReadExample.java)
-* **사용자 정의 예외**
+* **사용자 정의 예외**: 'Exception'클래스를 상속하여 사용자 정의 예외를 만들 수 있음. 이렇게 하면 특정 상황에서 발생하는 예외를 명확하게 처리할 수 있음.
 
 ***
 ## 자바18 데이터 입출력
 **18장**
-* **입출력 스트림**
-* **바이트 출력 스트림**
-* **바이트 입력 스트림**
-* **문자 입출력 스트림**
-* **보조 스트림**
-* **문자 변환 스트림**
-* **성능 향상 스트림**
-* **기본 타입 스트림**
-* **프린트 스트림**
-* **객체 스트림**
-* **File과 Files 클래스**
+* **입출력 스트림**: 자바의 입출력 시스템은 스트림(stream) 기반으로 설계되어 있음. 스트림은 데이터의 흐름을 추상화한 것으로 입력 스트림은 데이터를 읽는데 사용하고, 출력 스트림은 데이터를 쓰는데 사용됨. 입력 스트림('InputStream')과 출력 스트림('OutputStream')
+* **바이트 출력 스트림**: 바이트 단위로 데이터를 출력하는 스트림임. 'OutputStream'클래스를 상속하는 다양한 클래스가 있으며 주요 클래스는 다음과 같음. 'FileOutputStream'은 파일에 바이트를 쓸 때 사용함. 'BufferedOutStream'은 성능을 향상시키기 위해 버퍼링을 사용함.
+* **바이트 입력 스트림**: 바이트 단위로 데이터를 읽는 스트림임. 'InputStream'클래스를 상속하는 다양한 클래스가 있으며 주요 클래스는 다음과 같음. 'FileInputStream'은 파일에서 바이트를 읽을 때 사용함. 'BufferedInputStream'은 성능을 향상시키기 위해 버퍼링을 사용함.
+* **문자 입출력 스트림**: 문자 단위로 데이터를 읽고 쓰는 스트림임. 'Reader'와 'Writer'클래스를 상속하며 문자 인코딩을 처리함. 
+'FileReader'은 파일에서 문자를 읽을 때 사용함. 
+'FileWriter'는 파일에 문자를 쓸 때 사용함. 
+'BufferedReader'는 버퍼링을 통해 성능을 향상시킴. 
+'BufferedWriter'는 버퍼링을 통해 성능을 향상시킴.
+* **보조 스트림**: 다른 스트림을 보조하여 기능을 추가하는 스트림임. 예를 들어, 데이터의 읽기/쓰기를 보다 효율적으로 하거나 데이터 형식을 변환하는데 사용됨.
+'BufferedInputStream'/'BufferedOutputStream'은 성능 향상을 위해 데이터를 버퍼링함.
+'DataInputStream'/'DataOutputStream'는 기본 데이터 타입을 읽고 쓸 수 있도록 지원함.
+* **문자 변환 스트림**: 문자 인코딩과 디코딩을 처리하는 스트림임. 'InputStreamReader'와 'OutputStreamWriter'를 사용하여 바이트 스트림과 문자 스트림 간의 변환을 수행함.
+* **성능 향상 스트림**: 성능을 향상시키기 위해 버퍼링 또는 다른 기술을 사용하는 스트림임. 'BufferedInputStream', 'BufferedOutputStream', 'BufferedReader', 'BufferedWriter'등이 포함됨. 버퍼를 사용하여 성능을 크게 향상시킬 수 있음.
+* **기본 타입 스트림**: 자바의 기본 데이터 타입을 효율적으로 읽고 쓸 수 있는 스트림임. 
+'DataInputStream'은 기본 데이터 타입을 읽는 데 사용함. 
+'DataOutputStream'은 기본 데이터 타입을 쓰는 데 사용함.
+* **프린트 스트림**: 데이터를 포맷하여 출력하는 스트림임. 'printStream'과 'PrintWriter'를 사용하여 다양한 데이터 형식을 쉽게 출력할 수 있음.
+* **객체 스트림**: 객체를 직렬화하여 파일에 저장하거나 파일에서 읽어 객체를 복원하는데 사용함. 'ObjectInputStream'과 'ObjectOutputStream'을 사용하여 객체를 읽고 쓸 수 있음.
+* **File과 Files 클래스**: 
+File 클래스는 파일과 디렉토리를 다루기 위한 클래스이고 파일의 존재 여부 확인, 파일 생성, 삭제, 파일 속성 조회 등을 제공함.
+Files 클래스는 자바 7부터 제공되는 'java.nio.file'패키지의 클래스임. 파일과 디렉토리를 보다 현대적이고 효율적인 방법으로 처리할 수 있음.
+
+***
+## 자바19 네트워크 입출력
+**19장**
+* 네트워크 기초
+* IP 주소 얻기
+* TCP 네트워킹
+* UDP 네트워킹
+* 서버의 동시 요청 처리
+* JSON 데이터 형식
+* TCP 채팅 프로그램

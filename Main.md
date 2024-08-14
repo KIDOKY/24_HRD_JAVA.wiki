@@ -211,13 +211,17 @@
 ## 자바18 데이터 입출력
 **18장**
 * **입출력 스트림**: 자바의 입출력 시스템은 스트림(stream) 기반으로 설계되어 있음. 스트림은 데이터의 흐름을 추상화한 것으로 입력 스트림은 데이터를 읽는데 사용하고, 출력 스트림은 데이터를 쓰는데 사용됨. 입력 스트림('InputStream')과 출력 스트림('OutputStream')
+[InputStreamTest](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day07/InputStreamTest.java)
+[ServerExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day07/ServerExample.java)
 * **바이트 출력 스트림**: 바이트 단위로 데이터를 출력하는 스트림임. 'OutputStream'클래스를 상속하는 다양한 클래스가 있으며 주요 클래스는 다음과 같음. 'FileOutputStream'은 파일에 바이트를 쓸 때 사용함. 'BufferedOutStream'은 성능을 향상시키기 위해 버퍼링을 사용함.
+[FileOut](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day07/FileOut.java)
 * **바이트 입력 스트림**: 바이트 단위로 데이터를 읽는 스트림임. 'InputStream'클래스를 상속하는 다양한 클래스가 있으며 주요 클래스는 다음과 같음. 'FileInputStream'은 파일에서 바이트를 읽을 때 사용함. 'BufferedInputStream'은 성능을 향상시키기 위해 버퍼링을 사용함.
 * **문자 입출력 스트림**: 문자 단위로 데이터를 읽고 쓰는 스트림임. 'Reader'와 'Writer'클래스를 상속하며 문자 인코딩을 처리함. 
 'FileReader'은 파일에서 문자를 읽을 때 사용함. 
 'FileWriter'는 파일에 문자를 쓸 때 사용함. 
 'BufferedReader'는 버퍼링을 통해 성능을 향상시킴. 
 'BufferedWriter'는 버퍼링을 통해 성능을 향상시킴.
+[FileCopyAndConsoleOut](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day07/FileCopyAndConsoleOut.java)
 * **보조 스트림**: 다른 스트림을 보조하여 기능을 추가하는 스트림임. 예를 들어, 데이터의 읽기/쓰기를 보다 효율적으로 하거나 데이터 형식을 변환하는데 사용됨.
 'BufferedInputStream'/'BufferedOutputStream'은 성능 향상을 위해 데이터를 버퍼링함.
 'DataInputStream'/'DataOutputStream'는 기본 데이터 타입을 읽고 쓸 수 있도록 지원함.
@@ -231,27 +235,32 @@
 * **File과 Files 클래스**: 
 File 클래스는 파일과 디렉토리를 다루기 위한 클래스이고 파일의 존재 여부 확인, 파일 생성, 삭제, 파일 속성 조회 등을 제공함.
 Files 클래스는 자바 7부터 제공되는 'java.nio.file'패키지의 클래스임. 파일과 디렉토리를 보다 현대적이고 효율적인 방법으로 처리할 수 있음.
+[FilesExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day07/FilesExample.java)
 
 ***
 ## 자바19 네트워크 입출력
 **19장**
-* **네트워크 기초**
-* **IP 주소 얻기**
-* **TCP 네트워킹**
-* **UDP 네트워킹**
-* **서버의 동시 요청 처리**
-* **JSON 데이터 형식**
-* **TCP 채팅 프로그램**
+* **IP 주소 얻기**: 로컬 호스트와 원격 서버의 IP 주소를 확인하고, IPv4와 IPv6의 차이점을 설명함.
+[InetAddressExam](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day07/InetAddressExam.java)
+* **TCP 네트워킹**: 신뢰성 있는 데이터 전송을 위해 사용되는 TCP 프로토콜의 특징을 이해하고, 클라이언트와 서버 간 통신을 구현함. Java의 Socket과 ServerSocket 클래스를 사용하여 실제 네트워킹 프로그램을 작성함.
+[ClientExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day07/ClientExample.java)
+[ConsoleChatServer](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day07/ConsoleChatServer.java)
+[EchoClient](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day07/EchoClient.java)
+[EchoServer](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day07/EchoServer.java)
+* **UDP 네트워킹**: TCP와 달리 비연결성 프로토콜인 UDP의 특징을 학습하고, DatagramSocket과 DatagramPacket 클래스를 이용해 데이터 송수신을 구현함. 주로 빠른 전송이 필요한 경우 사용됨.
+* **서버의 동시 요청 처리**: 여러 클라이언트의 요청을 동시에 처리하기 위한 멀티스레드 서버를 구현함. 동시성 문제와 스레드 안전성의 중요성에 대해 이해함.
+* **JSON 데이터 형식**: 네트워크에서 주고 받는 데이터를 구조화된 형식으로 표현하기 위해 JSON을 사용함. JSON의 기본 구조를 학습하고 이를 이용해 데이터를 송수신 및 파싱하는 방법을 배움.
+* **TCP 채팅 프로그램**: 앞에서 배운 TCP 네트워킹 개념을 활용해 간단한 채팅 프로그램을 구현함. 클라이언트와 서버 간 실시간으로 메시지를 주고받는 기능을 작성함.
 
 ***
 ## 자바14 멀티 스레드
 **14장**
-* **멀티 스레드 개념**
-* **메인 스레드**
-* **작업 스레드 생성과 실행**
-* **스레드 이름**
-* **스레드 상태**
-* **스레드 동기화**
-* **스레드 안전 종료**
-* **데몬 스레드**
-* **스레드풀**
+* **멀티 스레드 개념**: 여러 스레드를 이용해 동시에 여러 작업을 처리하는 멀티 스레딩의 기본 개념을 다룸. 프로그램의 성능을 향상시키고 응답성을 높이는 방법을 학습함.
+* **메인 스레드**: 자바 애플리케이션이 실행될 때 자동으로 생성되는 메인 스레드의 역할을 이해함. 프로그램의 시작점이며 다른 스레드의 생성과 실행을 관리함.
+* **작업 스레드 생성과 실행**: 메인 스레드 외에 추가로 작업을 처리할 스레드를 생성하고 실행하는 방법을 배움. 'Thread'클래스와 'Runnable'인터페이스를 사용하여 스레드를 작성하고 실행해봄.
+* **스레드 이름**: 스레드에 이름을 부여하여 디버깅이나 로그 관리 시 스레드를 쉽게 식별할 수 있는 방법을 학습함. 스레드 이름은 'Thread'클래스와 'setName()'과 'getName()'메소드를 통해 설정하고 조회할 수 있음.
+* **스레드 상태**: 스레드의 생명주기를 이해하고 각 상태를 제어하는 방법을 배움. 스레드의 상태를 확인하고 적절히 관리하는 것이 중요함.
+* **스레드 동기화**: 여러 스레드가 동시에 공유 자원에 접근할 때 발생할 수 있는 문제를 방지하기 위해 동기화 기법을 학습함. 'synchronized'키워드를 사용하여 스레드 간의 충돌을 방지하는 방법을 다룸.
+* **스레드 안전 종료**: 스레드가 안전하게 종료될 수 있도록 관리하는 방법을 배움. 스레드를 강제로 종료하는 것은 위험할 수 있으므로 안전하게 종료 신호를 보내는 방법을 알아봄.
+* **데몬 스레드**: 메인 스레드가 종료될 때 자동으로 종료되는 데몬 스레드의 개념과 사용 방법을 학습함. 주로 백그라운드 작업에 사용되며 'setDaemon()'메소드를 통해 설정할 수 있음.
+* **스레드풀**: 스레드를 효율적으로 관리하기 위해 여러 스레드를 미리 생성해 두고 필요할 때 재사용하는 스레드풀의 개념을 학습함. Java의 'ExecutorService'를 이용해 스레드풀을 구현하는 방법을 다룸.

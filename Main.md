@@ -309,6 +309,9 @@ JSON의 기본 구조를 학습하고 이를 이용해 데이터를 송수신 �
 * **TCP 채팅 프로그램**: 앞에서 배운 TCP 네트워킹 개념을 활용해 간단한 채팅 프로그램을 구현함. 클라이언트와 서버 간 실시간으로 메시지를 주고받는 기능을 작성함.
 1. > [ClientExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day07/ClientExample.java)
 2. > [ConsoleChatServer](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day07/ConsoleChatServer.java)
+3. > [ConsoleChatClient](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day08/ConsoleChatClient.java)
+4. > [MultiClient](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day08/MultiClient.java)
+5. > [MultiServer](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day08/MultiServer.java)
 
 ***
 ## 자바15 컬렉션 자료구조
@@ -316,6 +319,7 @@ JSON의 기본 구조를 학습하고 이를 이용해 데이터를 송수신 �
 
 * 컬렉션 프레임워크
 * List 컬렉션
+1. > [ListExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day08/ListExample.java)
 * Set 컬렉션
 * Map 컬렉션
 * 검색 기능을 강화시킨 컬렉션

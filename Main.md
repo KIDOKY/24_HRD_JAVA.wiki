@@ -265,29 +265,36 @@ Java의 'ExecutorService'를 이용해 스레드풀을 구현하는 방법을 �
 **15장**
 
 * **컬렉션 프레임워크**: 객체를 저장하고 조작하는 표준화된 방법을 제공하는 라이브러리임. 
-주요 인터페이스로는 
-'<collection>: 모든 컬렉션의 기본 인터페이스', 
-'<List>: 순서가 있는 요소의 집합', 
-'<Set>: 중복되지 않는 요소의 집합', 
-'<Map>: 키와 값의 쌍으로 저장되는 데이터 구조'이 있고, 
-주요 구현 클래스는 'ArrayList', 'LinkedList', 'HashSet', 'TreeSet', 'HashMap', 'TreeMap', 'LinkedHashMap'이 있음.
+* 주요 인터페이스로는 
+1. > 'collection: 모든 컬렉션의 기본 인터페이스'
+2. > 'List: 순서가 있는 요소의 집합'
+3. > 'Set: 중복되지 않는 요소의 집합'
+4. > 'Map: 키와 값의 쌍으로 저장되는 데이터 구조'
+* 주요 구현 클래스는 
+1. > 'ArrayList'
+2. > 'LinkedList' 
+3. > 'HashSet'
+4. > 'TreeSet'
+5. > 'HashMap'
+6. > 'TreeMap'
+7. > 'LinkedHashMap'
 * **List 컬렉션**: 순서가 있는 컬렉션으로 중복된 요소를 허용함.
 주요 구현 클래스로는 '<ArrayList>: 동적 배열을 사용하고 검색 및 인덱스 기반 접근이 빠름', '<LinkedList>: 이중 연결 리스트를 사용하고 삽입 및 삭제가 빠름'가 있음.
 1. > [ListExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day08/ListExample.java)
 * **Set 컬렉션**: 중복된 요소를 허용하지 않는 컬렉션임. 
-주요 구현 클래스로는 '<HashSet>: 해시 테이블을 사용, 빠른 검색 및 삽입', '<LinkedHashSet>: 해시 테이블과 링크드 리스트를 사용, 순서 보장', '<TreeSet>: 이진 검색 트리를 사용, 요소가 정렬됨'이 있고 특징은 순서가 보장되지 않거나 정렬된 순서를 보장함.
+주요 구현 클래스로는 'HashSet: 해시 테이블을 사용, 빠른 검색 및 삽입', 'LinkedHashSet: 해시 테이블과 링크드 리스트를 사용, 순서 보장', 'TreeSet: 이진 검색 트리를 사용, 요소가 정렬됨'이 있고 특징은 순서가 보장되지 않거나 정렬된 순서를 보장함.
 * **Map 컬렉션**: Map은 키와 값의 쌍으로 데이터를 저장함. 
 주요 구현 클래스로는 
-'<HashMap>: 해시 테이블을 사용, 빠른 검색함.', 
-'<LinkedHashMap>: 해시 테이블과 링크드 리스트를 사용, 순서 보장함.', 
-'<TreeMap>: 이진 검색 트리를 사용, 정렬된 순서'가 있음.
+'HashMap: 해시 테이블을 사용, 빠른 검색함.', 
+'LinkedHashMap: 해시 테이블과 링크드 리스트를 사용, 순서 보장함.', 
+'TreeMap: 이진 검색 트리를 사용, 정렬된 순서'가 있음.
 특징은 키는 유일해야 하며, 값은 중복될 수 있음.
 * **검색 기능을 강화시킨 컬렉션**: 
 'Collections.binarySearch(List<T> list, T key): 정렬된 리스트에서 이진 검색 수행.'
 'Stream API: 복잡한 검색 및 필터링 작업을 수행할 수 있는 유용한 기능 제공.'
-* **LIFO와 FIFO 컬렉션**: LIFO (Last In, First Out)로는 '<Stack>: 마지막에 추가된 요소가 가장 먼저 제거됨',
-FIFO (First In, First Out)로는 '<Queue>: 가장 먼저 추가된 요소가 가장 먼저 제거됨'
-주요 구현 클래스로는 '<LinkedList> (FIFO 큐 구현)', '<PriorityQueue>: 우선순위에 따라 요소를 처리'가 있음.
+* **LIFO와 FIFO 컬렉션**: LIFO (Last In, First Out)로는 'Stack: 마지막에 추가된 요소가 가장 먼저 제거됨',
+FIFO (First In, First Out)로는 'Queue: 가장 먼저 추가된 요소가 가장 먼저 제거됨'
+주요 구현 클래스로는 'LinkedList (FIFO 큐 구현)', 'PriorityQueue: 우선순위에 따라 요소를 처리'가 있음.
 * **동기화된 컬렉션**: 멀티스레드 환경에서 안전하게 사용할 수 있도록 synchronized된 컬렉션을 제공함. 주요 클래스로는
 Collections.synchronizedList(List<T> list), Collections.synchronizedSet(Set<T> set), Collections.synchronizedMap(Map<K, V> map)가 있음.
 * **수정할 수 없는 컬렉션**: 변경할 수 없는 읽기 전용 컬렉션을 제공함.

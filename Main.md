@@ -212,7 +212,7 @@ final 메소드는 오버라이딩을 허용하지 않는 메소드로 'final'�
 * **자바 표준 모듈**: 자바 9부터 자바 SE 플랫폼은 모듈화되어 제공됨. 
 * 주요 표준 모듈에는 
 1. > java.base
-2. > java.sql'
+2. > java.sql
 3. > java.logging
 4. > java.xml 등이 있으며 각 모듈은 자바 SE의 일부 기능을 제공함.
 
@@ -250,8 +250,10 @@ final 메소드는 오버라이딩을 허용하지 않는 메소드로 'final'�
 ## 자바14 멀티 스레드
 **14장**
 
-* **멀티 스레드 개념**: 여러 스레드를 이용해 동시에 여러 작업을 처리하는 멀티 스레딩의 기본 개념을 다룸. 프로그램의 성능을 향상시키고 응답성을 높이는 방법을 학습함.
-* **메인 스레드**: 자바 애플리케이션이 실행될 때 자동으로 생성되는 메인 스레드의 역할을 이해함. 프로그램의 시작점이며 다른 스레드의 생성과 실행을 관리함.
+* **멀티 스레드 개념**: 여러 스레드를 이용해 동시에 여러 작업을 처리하는 멀티 스레딩의 기본 개념을 다룸. 
+프로그램의 성능을 향상시키고 응답성을 높이는 방법을 학습함.
+* **메인 스레드**: 자바 애플리케이션이 실행될 때 자동으로 생성되는 메인 스레드의 역할을 이해함. 
+프로그램의 시작점이며 다른 스레드의 생성과 실행을 관리함.
 * **작업 스레드 생성과 실행**: 메인 스레드 외에 추가로 작업을 처리할 스레드를 생성하고 실행하는 방법을 배움. 
 'Thread'클래스와 'Runnable'인터페이스를 사용하여 스레드를 작성하고 실행해봄.
 * **스레드 이름**: 스레드에 이름을 부여하여 디버깅이나 로그 관리 시 스레드를 쉽게 식별할 수 있는 방법을 학습함. 
@@ -259,7 +261,8 @@ final 메소드는 오버라이딩을 허용하지 않는 메소드로 'final'�
 * **스레드 상태**: 스레드의 생명주기를 이해하고 각 상태를 제어하는 방법을 배움. 스레드의 상태를 확인하고 적절히 관리하는 것이 중요함.
 * **스레드 동기화**: 여러 스레드가 동시에 공유 자원에 접근할 때 발생할 수 있는 문제를 방지하기 위해 동기화 기법을 학습함. 
 'synchronized'키워드를 사용하여 스레드 간의 충돌을 방지하는 방법을 다룸.
-* **스레드 안전 종료**: 스레드가 안전하게 종료될 수 있도록 관리하는 방법을 배움. 스레드를 강제로 종료하는 것은 위험할 수 있으므로 안전하게 종료 신호를 보내는 방법을 알아봄.
+* **스레드 안전 종료**: 스레드가 안전하게 종료될 수 있도록 관리하는 방법을 배움. 
+스레드를 강제로 종료하는 것은 위험할 수 있으므로 안전하게 종료 신호를 보내는 방법을 알아봄.
 * **데몬 스레드**: 메인 스레드가 종료될 때 자동으로 종료되는 데몬 스레드의 개념과 사용 방법을 학습함. 
 주로 백그라운드 작업에 사용되며 'setDaemon()'메소드를 통해 설정할 수 있음.
 * **스레드풀**: 스레드를 효율적으로 관리하기 위해 여러 스레드를 미리 생성해 두고 필요할 때 재사용하는 스레드풀의 개념을 학습함. 
@@ -271,56 +274,76 @@ Java의 'ExecutorService'를 이용해 스레드풀을 구현하는 방법을 �
 
 * **컬렉션 프레임워크**: 객체를 저장하고 조작하는 표준화된 방법을 제공하는 라이브러리임. 
 * 주요 인터페이스로는 
-1. > 'collection: 모든 컬렉션의 기본 인터페이스'
-2. > 'List: 순서가 있는 요소의 집합'
-3. > 'Set: 중복되지 않는 요소의 집합'
-4. > 'Map: 키와 값의 쌍으로 저장되는 데이터 구조'
+1. > collection: 모든 컬렉션의 기본 인터페이스
+2. > List: 순서가 있는 요소의 집합
+3. > Set: 중복되지 않는 요소의 집합
+4. > Map: 키와 값의 쌍으로 저장되는 데이터 구조
 * 주요 구현 클래스는 
-1. > 'ArrayList'
-2. > 'LinkedList' 
-3. > 'HashSet'
-4. > 'TreeSet'
-5. > 'HashMap'
-6. > 'TreeMap'
-7. > 'LinkedHashMap'
+1. > ArrayList
+2. > LinkedList 
+3. > HashSet
+4. > TreeSet
+5. > HashMap
+6. > TreeMap
+7. > LinkedHashMap
 * **List 컬렉션**: 순서가 있는 컬렉션으로 중복된 요소를 허용함.
-주요 구현 클래스로는 '<ArrayList>: 동적 배열을 사용하고 검색 및 인덱스 기반 접근이 빠름', '<LinkedList>: 이중 연결 리스트를 사용하고 삽입 및 삭제가 빠름'가 있음.
+* 주요 구현 클래스로는
+1. > <ArrayList>: 동적 배열을 사용하고 검색 및 인덱스 기반 접근이 빠름
+2. > <LinkedList>: 이중 연결 리스트를 사용하고 삽입 및 삭제가 빠름'가 있음
 1. > [ListExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day08/ListExample.java)
 * **Set 컬렉션**: 중복된 요소를 허용하지 않는 컬렉션임. 
-주요 구현 클래스로는 'HashSet: 해시 테이블을 사용, 빠른 검색 및 삽입', 'LinkedHashSet: 해시 테이블과 링크드 리스트를 사용, 순서 보장', 'TreeSet: 이진 검색 트리를 사용, 요소가 정렬됨'이 있고 특징은 순서가 보장되지 않거나 정렬된 순서를 보장함.
+* 주요 구현 클래스로는
+1. > HashSet: 해시 테이블을 사용, 빠른 검색 및 삽입 
+2. > LinkedHashSet: 해시 테이블과 링크드 리스트를 사용, 순서 보장
+3. > TreeSet: 이진 검색 트리를 사용, 요소가 정렬됨'이 있고 특징은 순서가 보장되지 않거나 정렬된 순서를 보장함
 * **Map 컬렉션**: Map은 키와 값의 쌍으로 데이터를 저장함. 
-주요 구현 클래스로는 
-'HashMap: 해시 테이블을 사용, 빠른 검색함.', 
-'LinkedHashMap: 해시 테이블과 링크드 리스트를 사용, 순서 보장함.', 
-'TreeMap: 이진 검색 트리를 사용, 정렬된 순서'가 있음.
-특징은 키는 유일해야 하며, 값은 중복될 수 있음.
+* 주요 구현 클래스로는
+1. > HashMap: 해시 테이블을 사용, 빠른 검색함
+2. > LinkedHashMap: 해시 테이블과 링크드 리스트를 사용, 순서 보장함
+3. > TreeMap: 이진 검색 트리를 사용, 정렬된 순서'가 있음
+4. 특징은 키는 유일해야 하며, 값은 중복될 수 있음.
 * **검색 기능을 강화시킨 컬렉션**: 
-'Collections.binarySearch(List<T> list, T key): 정렬된 리스트에서 이진 검색 수행.'
-'Stream API: 복잡한 검색 및 필터링 작업을 수행할 수 있는 유용한 기능 제공.'
-* **LIFO와 FIFO 컬렉션**: LIFO (Last In, First Out)로는 'Stack: 마지막에 추가된 요소가 가장 먼저 제거됨',
-FIFO (First In, First Out)로는 'Queue: 가장 먼저 추가된 요소가 가장 먼저 제거됨'
-주요 구현 클래스로는 'LinkedList (FIFO 큐 구현)', 'PriorityQueue: 우선순위에 따라 요소를 처리'가 있음.
-* **동기화된 컬렉션**: 멀티스레드 환경에서 안전하게 사용할 수 있도록 synchronized된 컬렉션을 제공함. 주요 클래스로는
-Collections.synchronizedList(List<T> list), Collections.synchronizedSet(Set<T> set), Collections.synchronizedMap(Map<K, V> map)가 있음.
+1. > Collections.binarySearch(List<T> list, T key): 정렬된 리스트에서 이진 검색 수행
+2. > Stream API: 복잡한 검색 및 필터링 작업을 수행할 수 있는 유용한 기능 제공
+* **LIFO와 FIFO 컬렉션**: LIFO (Last In, First Out)로는 
+1. > Stack: 마지막에 추가된 요소가 가장 먼저 제거됨
+* FIFO (First In, First Out)로는
+1. > Queue: 가장 먼저 추가된 요소가 가장 먼저 제거됨
+* 주요 구현 클래스로는
+1. > LinkedList (FIFO 큐 구현)
+2. > PriorityQueue: 우선순위에 따라 요소를 처리
+* **동기화된 컬렉션**: 멀티스레드 환경에서 안전하게 사용할 수 있도록 synchronized된 컬렉션을 제공함. 
+* 주요 클래스로는
+1. > Collections.synchronizedList(List<T> list)
+2. > Collections.synchronizedSet(Set<T> set) 
+3. > Collections.synchronizedMap(Map<K, V> map)
 * **수정할 수 없는 컬렉션**: 변경할 수 없는 읽기 전용 컬렉션을 제공함.
-주요 클래스로는 Collections.unmodifiableList(List<T> list), Collections.unmodifiableSet(Set<T> set)
-,Collections.unmodifiableMap(Map<K, V> map)가 있음.
+* 주요 클래스로는
+1. > Collections.unmodifiableList(List<T> list)
+2. > Collections.unmodifiableSet(Set<T> set)
+3. > Collections.unmodifiableMap(Map<K, V> map)
 
 ***
 ## 자바18 데이터 입출력
 **18장**
 
-* **입출력 스트림**: 자바의 입출력 시스템은 스트림(stream) 기반으로 설계되어 있음. 스트림은 데이터의 흐름을 추상화한 것으로 입력 스트림은 데이터를 읽는데 사용하고, 출력 스트림은 데이터를 쓰는데 사용됨. 입력 스트림('InputStream')과 출력 스트림('OutputStream')
+* **입출력 스트림**: 자바의 입출력 시스템은 스트림(stream) 기반으로 설계되어 있음. 스트림은 데이터의 흐름을 추상화한 것임. 
+1. > 입력 스트림('InputStream'): 데이터를 읽는데 사용함.
+2. > 출력 스트림('OutputStream'): 데이터를 쓰는데 사용함.
 1. > [InputStreamTest](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day07/InputStreamTest.java)
 2. > [ServerExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day07/ServerExample.java)
-* **바이트 출력 스트림**: 바이트 단위로 데이터를 출력하는 스트림임. 'OutputStream'클래스를 상속하는 다양한 클래스가 있으며 주요 클래스는 다음과 같음. 'FileOutputStream'은 파일에 바이트를 쓸 때 사용함. 'BufferedOutStream'은 성능을 향상시키기 위해 버퍼링을 사용함.
+* **바이트 출력 스트림**: 바이트 단위로 데이터를 출력하는 스트림임. 'OutputStream'클래스를 상속하는 다양한 클래스가 있으며 주요 클래스는 다음과 같음. 
+1. > FileOutputStream: 파일에 바이트를 쓸 때 사용함. 
+2. > BufferedOutStream: 성능을 향상시키기 위해 버퍼링을 사용함.
 1. > [FileOut](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day07/FileOut.java)
-* **바이트 입력 스트림**: 바이트 단위로 데이터를 읽는 스트림임. 'InputStream'클래스를 상속하는 다양한 클래스가 있으며 주요 클래스는 다음과 같음. 'FileInputStream'은 파일에서 바이트를 읽을 때 사용함. 'BufferedInputStream'은 성능을 향상시키기 위해 버퍼링을 사용함.
+* **바이트 입력 스트림**: 바이트 단위로 데이터를 읽는 스트림임. 'InputStream'클래스를 상속하는 다양한 클래스가 있으며 주요 클래스는 다음과 같음. 
+1. > FileInputStream: 파일에서 바이트를 읽을 때 사용함. 
+2. > BufferedInputStream: 성능을 향상시키기 위해 버퍼링을 사용함.
 * **문자 입출력 스트림**: 문자 단위로 데이터를 읽고 쓰는 스트림임. 'Reader'와 'Writer'클래스를 상속하며 문자 인코딩을 처리함. 
-'FileReader'은 파일에서 문자를 읽을 때 사용함. 
-'FileWriter'는 파일에 문자를 쓸 때 사용함. 
-'BufferedReader'는 버퍼링을 통해 성능을 향상시킴. 
-'BufferedWriter'는 버퍼링을 통해 성능을 향상시킴.
+1. > FileReader: 파일에서 문자를 읽을 때 사용함. 
+2. > FileWriter: 파일에 문자를 쓸 때 사용함. 
+3. > BufferedReader: 버퍼링을 통해 성능을 향상시킴. 
+4. > BufferedWriter: 버퍼링을 통해 성능을 향상시킴.
 1. > [FileCopyAndConsoleOut](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day07/FileCopyAndConsoleOut.java)
 * **보조 스트림**: 다른 스트림을 보조하여 기능을 추가하는 스트림임. 예를 들어, 데이터의 읽기/쓰기를 보다 효율적으로 하거나 데이터 형식을 변환하는데 사용됨.
 'BufferedInputStream'/'BufferedOutputStream'은 성능 향상을 위해 데이터를 버퍼링함.

@@ -388,16 +388,16 @@ JSON의 기본 구조를 학습하고 이를 이용해 데이터를 송수신 �
 
 * JDBC 개요
 * 데이터 저장
-[DBTest](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day09/DBTest.java)
-[BoardInsertExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day09/BoardInsertExample.java)
-[UserinsertExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day09/UserinsertExample.java)
+1. > [DBTest](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day09/DBTest.java)
+2. > [BoardInsertExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day09/BoardInsertExample.java)
+3. > [UserinsertExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day09/UserinsertExample.java)
 * 데이터 수정
 * 데이터 삭제
 * 데이터 읽기
-[BoardSelectExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day09/BoardSelectExample.java)
-[UserSelectExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day09/UserSelectExample.java)
-[PersonSelect](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day09/PersonSelect.java)
-[Person](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day09/Person.java)
+1. > [BoardSelectExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day09/BoardSelectExample.java)
+2. > [UserSelectExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day09/UserSelectExample.java)
+3. > [PersonSelect](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day09/PersonSelect.java)
+4. > [Person](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day09/Person.java)
 * 프로시저와 함수 호출
 * 트랜잭션 처리
 * 게시판 구현

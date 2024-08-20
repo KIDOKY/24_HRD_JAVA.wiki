@@ -13,6 +13,7 @@
 * [첫번째 예제](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/Hello.java)
 * java api 사이트 참고<ctrl + f를 사용해서 단어 찾으면 됨>
 * JSON(https://github.com/stleary/JSON-java)
+* MySQL(https://www.mysql.com/)
 
 
 ***
@@ -114,10 +115,9 @@ final 필드와 상수는 'final'키워드를 사용하여 수정할 수 없는 
 5. > [SupersonicAirplaneExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day04/SupersonicAirplaneExample.java)
 6. > [JobApp2](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day04/JobApp2.java)
 7. > [Company2](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day04/Company2.java)
-* **패키지** : 관련된 클래스를 그룹화하여 코드의 구조를 명확히 하고 이름 충돌을 방지하고 'package'키워드를 사용하여 클래스 파일의 상단에 정의함.
 * **접근 제한자**:
 1. > 'public'은 모든 클래스에서 접근 가능. 
-2. > 'protected'는 같은 패키지나 상속받은 클래스에서 접근 가능. 
+2. > 'protected'는 같은 패키지나 상속받은 클래스에서 접근 가능.
 3. > 'default'는 같은 패키지 내에서만 접근 가능. 
 4. > 'private'는 같은 클래스 내에서만 접근 가능.
 * **Getter와 Setter**: 'Getter'는 필드의 값을 반환하는 메소드임. 'Setter'는 필드의 값을 설정하는 메소드임.
@@ -145,7 +145,6 @@ final 메소드는 오버라이딩을 허용하지 않는 메소드로 'final'�
 * **객체 타입 확인<instanceof 연산자>**: instanceof 연산자는 객체가 특정 클래스의 인스턴스인지 또는 그 클래스의 서브클래스의 인스턴스인지 확인할 때 사용함.
 1. > [GameCharacterTest](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day04/GameCharacterTest.java)
 * **추상 클래스**: 'abstract'키워드를 사용하여 정의하며 인스턴스를 직접 생성할 수 없음. 
-추상 클래스는 하나 이상의 추상 메소드를 포함할 수 있으며 이를 상속받은 자식 클래스에서 구현해야 함.
 
 ***
 ## 자바08 인터페이스
@@ -167,8 +166,8 @@ final 메소드는 오버라이딩을 허용하지 않는 메소드로 'final'�
 6. > [TV](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/TV.java)
 7. > [SoundableExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/SoundableExample.java)
 * **인터페이스 상속**: 인터페이스는 다른 인터페이스를 상속할 수 있으며 상속받은 인터페이스는 상위 인터페이스의 모든 메소드를 포함함.
-* **다형성**: 인터페이스를 사용하여 다형성을 구현할 수 있음. 동일한 인터페이스를 구현하는 다양한 클래스의 객체를 동일한 타입으로 다룰 수 있음.
-* **객체 타입 확인<instanceof 연산자>**: instanceof 연산자는 객체가 특정 인터페이스를 구현하는지 확인할 때 사용함. 이를 통해 객체가 특정 타입의 인스턴스인지 확인할 수 있음.
+* **다형성**: 동일한 인터페이스를 구현하는 다양한 클래스의 객체를 동일한 타입으로 다룰 수 있음.
+* **객체 타입 확인<instanceof 연산자>**: instanceof 연산자는 객체가 특정 인터페이스를 구현하는지 확인할 때 사용함.
 1. > [SchoolApp](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/SchoolApp.java)
 2. > [Person](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/Person.java)
 3. > [Staff](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day05/Staff.java)
@@ -195,26 +194,15 @@ final 메소드는 오버라이딩을 허용하지 않는 메소드로 'final'�
 ## 자바10 라이브러리와 모듈
 **10장**
 
-* **라이브러리**: 자바에서 라이브러리는 재사용 가능한 코드 집합으로 클래스를 포함한 JAR 파일 형태로 배포됨. 
-일반적으로 외부 라이브러리나 자바 표준 라이브러리가 이에 해당함.
-* **모듈**: 자바 9에서 도입된 모듈 시스템은 코드의 구조를 더 잘 정의하고 의존성을 명확히 하여 애플리케이션을 더 쉽게 관리하고 유지보수할 수 있도록 함. 
-모듈은 'module-info.java'파일을 사용하여 정의함.
+* **라이브러리**: 자바에서 라이브러리는 재사용 가능한 코드 집합으로 클래스를 포함한 JAR 파일 형태로 배포됨.
+* **모듈**: 코드의 구조를 더 잘 정의하고 의존성을 명확히 하여 애플리케이션을 더 쉽게 관리하고 유지보수할 수 있도록 함.
 * **응용프로그램 모듈화**: 애플리케이션을 여러 모듈로 나누어 각 모듈이 독립적이면서도 명확하게 정의된 인터페이스를 통해 상호작용하도록 함. 
 이렇게 하면 코드의 재사용성과 유지보수성이 향상됨.
-* **모듈 배포용 JAR 파일**: 모듈을 배포할 때는 모듈화된 JAR 파일을 사용하여 모듈의 메타데이터를 포함시킴. 
-'module-info.class'파일이 JAR의 루트에 위치하여 모듈의 정보를 제공함.
+* **모듈 배포용 JAR 파일**: 모듈을 배포할 때는 모듈화된 JAR 파일을 사용하여 모듈의 메타데이터를 포함시킴.
 * **패키지 은닉**: 모듈 시스템을 사용하여 패키지와 클래스의 접근을 제어할 수 있음. 모듈 외부에서 접근할수 없는 내부 API를 정의하고 필요한 패키지만 외부에 공개할 수 있음.
 * **전이 의존**: 자바 모듈 시스템에서 모듈 A가 모듈 B를 'requires'하고 모듈 B가 모듈 C를 'requires'하면 모듈 A는 모듈 C를 직접적으로 명시하지 않더라도 모듈 C에 의존하게 됨. 이는 모듈 의존성을 명확히 하고 전이 의존성 관리에 도움을 줌.
-* **집합 모듈**: 자바 9에서 도입된 개념으로 모듈을 그룹화하여 큰 모듈을 구성할 수 있는 기능을 제공함. 그러나 이 기능은 표준 자바 API에는 포함되지 않았음. 
-일부 자바 플랫폼에서는 이 기능을 활용할 수 있음.
 * **리플렉션 허용**: 자바 모듈 시스템에서 모듈 간 리플렉션을 제어할 수 있음. 모듈은 자신의 패키지를 공개하거나 리플렉션을 통해 다른 모듈의 접근을 허용할 수 있음.
 이는 보안과 접근 제어를 강화하는데 도움을 줌.
-* **자바 표준 모듈**: 자바 9부터 자바 SE 플랫폼은 모듈화되어 제공됨. 
-* 주요 표준 모듈에는 
-1. > java.base
-2. > java.sql
-3. > java.logging
-4. > java.xml 등이 있으며 각 모듈은 자바 SE의 일부 기능을 제공함.
 
 ***
 ## 외전: 실전 객체 지향 프로그래밍<쇼핑몰 프로그램 개발>
@@ -232,7 +220,7 @@ final 메소드는 오버라이딩을 허용하지 않는 메소드로 'final'�
 **11장**
 
 * **예외와 예외 클래스**: 예외는 프로그램 실행 중 발생할 수 있는 예외 상황을 나타내는 객체임. 예외는 일반적으로 예기치 못한 상황이나 오류를 처리하기 위해 사용됨. 
-예외 클래스는 'Throwable'클래스를 상속받은 두 가지 주요 클래스가 있음. 'Exception'은 일반적인 예외를 나타내고 런타임 예외와 체크드 예외를 포함함. 'RuntimeException'은 런타임 예외를 나타냄. 주로 프로그래밍 오류로 인해 발생하며 체크드 예외와 달리 컴파일 타임에 처리되지 않아도 됨.
+예외 클래스는 'Throwable'클래스를 상속받은 두 가지 주요 클래스가 있음. 'Exception'은 일반적인 예외를 나타내고 런타임 예외와 체크드 예외를 포함함. 'RuntimeException'은 런타임 예외를 나타냄.
 1. > [InsufficientException](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day06/InsufficientException.java)
 * **예외 처리 코드**: 예외가 발생할 수 있는 코드 블록을 'try'블록으로 감싸고, 발생할 수 있는 예외를 'catch'블록에서 처리함. 
 필요에 따라 'finally'블록을 추가하여 예외 발생 여부와 관계없이 실행할 코드를 작성할 수 있음.

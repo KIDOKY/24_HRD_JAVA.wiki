@@ -389,3 +389,8 @@ JSON의 기본 구조를 학습하고 이를 이용해 데이터를 송수신 �
 * 프로시저와 함수 호출
 * 트랜잭션 처리
 * 게시판 구현
+[BoardExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day10/BoardExample.java)
+[Board](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day10/Board.java)
+[ConnectDB](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day10/ConnectDB.java)
+[ConnectDBTest]((https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day10/ConnectDBTest.java)
+[DataModel](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day10/DataModel.java)

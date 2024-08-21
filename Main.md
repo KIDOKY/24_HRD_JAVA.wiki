@@ -392,5 +392,5 @@ JSON의 기본 구조를 학습하고 이를 이용해 데이터를 송수신 �
 1. > [BoardExample](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day10/BoardExample.java)
 2. > [Board](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day10/Board.java)
 3. > [ConnectDB](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day10/ConnectDB.java)
-4. > [ConnectDBTest]((https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day10/ConnectDBTest.java)
+4. > [ConnectDBTest](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day10/ConnectDBTest.java)
 5. > [DataModel](https://github.com/KIDOKY/24_HRD_JAVA/blob/main/day10/DataModel.java)

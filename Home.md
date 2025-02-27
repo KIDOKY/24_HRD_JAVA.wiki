@@ -1,1 +1,1 @@
-Welcome to the 24_HRD_JAVA wiki!
+24년도 HRD JAVA입니다.
